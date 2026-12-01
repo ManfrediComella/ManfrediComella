@@ -8,4 +8,4 @@ During my studies I developed a particular interest in theoretical computer scie
  
 **Main tools** Rust, Python, C · PyTorch, Burn · Linux, Docker
  
-[CV](./CV_Manfredi_Comella.pdf) · [LinkedIn](https://www.linkedin.com/in/manfredi-comella-916665341/) · [Email](mailto:manfredi@comella.it)
+[CV](./ManfrediComellaCV.pdf) · [LinkedIn](https://www.linkedin.com/in/manfredi-comella-916665341/) · [Email](mailto:manfredi@comella.it)
